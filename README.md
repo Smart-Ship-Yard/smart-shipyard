@@ -45,5 +45,7 @@
 - 멘토: 박해규 멘토님
 - 팀장: 고명재 (Frontend & 3D Engineer)
 - 팀원: 이정기 (Backend & Streaming Engineer)
-- 팀원: 이주현 (AI Vision)
+- 팀원: 이주현 (AI Vision, 위치 추정·SLAM)
+  - YOLOv8 학습과 뎁스 카메라 기반 사건 좌표 측정 (ship_ugv_perception 일부)
+  - UWB·IMU·라이다·엔코더 기반 위치 추정 (uwb_dwm1001_driver, uwb_map_calibration, heading_complementary_filter, wheel_odom_bridge, slam_map_alignment, ship_ugv_localization)
 - 팀원: 이한종 (Edge H/W & PM)
